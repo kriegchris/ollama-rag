@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+env.bak/
+venv.bak/
+
+# Pytest cache
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# IDEs
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data, models, and vector stores
+data/
+vectorstores/
+
+# Database files
+*.sqlite3
+*.db
+
+# Chroma DB files
+chroma.sqlite3
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# OneDrive temporary files
+~$*
+OneDriveTemp/
+
+# Logs and temp
+*.log
+*.tmp
+*.cache
+
+# Secrets and credentials
+.env
+credentials.json
+secret_keys.json
